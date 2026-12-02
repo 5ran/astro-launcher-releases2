@@ -1,29 +1,29 @@
 {
   "Source": "https://offsets.imtheo.lol",
-  "Roblox Version": "version-2c6fd5e09aaf4cfa",
+  "Roblox Version": "version-a6be0dc9d0dd480e",
   "Dumper Version": "2.2.5",
   "Dumped With": "RbxDumperV2",
-  "Dumped At": "07:30 17/11/2026",
+  "Dumped At": "19:53 01/12/2026",
   "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
   "Discord": "https://offsets.imtheo.lol/discord",
   "Total Offsets": 394,
   "Offsets": {
     "TaskScheduler": {
-      "Pointer": 148528536,
+      "Pointer": 150043224,
       "JobStart": 200,
       "JobEnd": 208,
       "JobName": 24,
-      "MaxFPS": 176
+      "MaxFPS": 4096
     },
     "VisualEngine": {
-      "Pointer": 143223704,
+      "Pointer": 144733464,
       "Dimensions": 2832,
       "ViewMatrix": 432,
       "RenderView": 3152,
       "FakeDataModel": 2800
     },
     "FakeDataModel": {
-      "Pointer": 148988776,
+      "Pointer": 150359824,
       "RealDataModel": 504
     },
     "RenderView": {
@@ -71,9 +71,9 @@
       "CFrame": 256
     },
     "DataModel": {
-      "PlaceId": 416,
-      "GameId": 408,
-      "CreatorId": 400,
+      "PlaceId": 0,
+      "GameId": 0,
+      "CreatorId": 0,
       "GameLoaded": 1464,
       "JobId": 264,
       "Workspace": 360,
@@ -83,11 +83,11 @@
       "ToRenderView1": 472,
       "ToRenderView2": 8,
       "ToRenderView3": 40,
-      "PrimitiveCount": 1072
+      "PrimitiveCount": 421
     },
     "RunService": {
-      "HeartbeatTask": 167480,
-      "HeartbeatFPS": 190
+      "HeartbeatTask": 504,
+      "HeartbeatFPS": 220
     },
     "RenderJob": {
       "RenderView": 480,
@@ -95,17 +95,17 @@
       "RealDataModel": 496
     },
     "Workspace": {
-      "World": 1016,
-      "ReadOnlyGravity": 2504,
-      "DistributedGameTime": 1216,
-      "CurrentCamera": 1184
+      "World": 1032,
+      "ReadOnlyGravity": 2552,
+      "DistributedGameTime": 1224,
+      "CurrentCamera": 1192
     },
     "World": {
-      "Gravity": 536,
-      "worldStepsPerSec": 2152,
-      "FallenPartsDestroyHeight": 524,
-      "AirProperties": 560,
-      "Primitives": 672
+      "Gravity": 528,
+      "worldStepsPerSec": 2160,
+      "FallenPartsDestroyHeight": 516,
+      "AirProperties": 552,
+      "Primitives": 664
     },
     "AirProperties": {
       "AirDensity": 24,
@@ -118,7 +118,7 @@
       "WaterWaveSize": 488,
       "WaterWaveSpeed": 492,
       "WaterColor": 456,
-      "MaterialColors": 1184
+      "MaterialColors": 1192
     },
     "MaterialColors": {
       "Asphalt": 48,
@@ -154,7 +154,7 @@
       "Looped": 277
     },
     "SpawnLocation": {
-      "AllowTeamChangeOnTouch": 472,
+      "AllowTeamChangeOnTouch": 61,
       "Enabled": 473,
       "Neutral": 474,
       "ForcefieldDuration": 464,
@@ -172,21 +172,21 @@
       "RoughnessMap": 368
     },
     "ParticleEmitter": {
-      "Brightness": 516,
-      "LightEmission": 544,
-      "LightInfluence": 548,
-      "Texture": 424,
-      "ZOffset": 588,
-      "Lifetime": 476,
-      "Rate": 560,
-      "Rotation": 492,
-      "RotSpeed": 484,
-      "Speed": 500,
-      "SpreadAngle": 508,
-      "Acceleration": 456,
-      "Drag": 520,
-      "TimeScale": 580,
-      "VelocityInheritance": 584
+      "Brightness": 1348,
+      "LightEmission": 1376,
+      "LightInfluence": 1380,
+      "Texture": 1176,
+      "ZOffset": 1420,
+      "Lifetime": 1292,
+      "Rate": 1392,
+      "Rotation": 1308,
+      "RotSpeed": 1300,
+      "Speed": 1316,
+      "SpreadAngle": 1324,
+      "Acceleration": 1256,
+      "Drag": 1352,
+      "TimeScale": 1412,
+      "VelocityInheritance": 1416
     },
     "Beam": {
       "Brightness": 360,
@@ -207,17 +207,17 @@
       "LocalPlayer": 280,
       "UserId": 184,
       "DisplayName": 288,
-      "HealthDisplayDistance": 928,
-      "NameDisplayDistance": 944,
-      "ModelInstance": 672,
-      "Team": 736,
-      "TeamColor": 952,
-      "LocaleId": 256,
-      "AccountAge": 868,
-      "MinZoomDistance": 884,
-      "MaxZoomDistance": 880,
-      "CameraMode": 888,
-      "Mouse": 4728
+      "HealthDisplayDistance": 960,
+      "NameDisplayDistance": 976,
+      "ModelInstance": 704,
+      "Team": 768,
+      "TeamColor": 984,
+      "LocaleId": 0,
+      "AccountAge": 900,
+      "MinZoomDistance": 916,
+      "MaxZoomDistance": 912,
+      "CameraMode": 920,
+      "Mouse": 4912
     },
     "Team": {
       "BrickColor": 160
@@ -229,7 +229,7 @@
       "WalkspeedCheck": 924,
       "JumpPower": 412,
       "JumpHeight": 408,
-      "HipHeight": 392,
+      "HipHeight": 0,
       "MaxSlopeAngle": 420,
       "SeatPart": 240,
       "HumanoidRootPart": 1120,
@@ -260,7 +260,7 @@
       "HumanoidStateID": 32,
       "FloorMaterial": 376,
       "TargetPoint": 320,
-      "PlatformStatePointer": 2899206071
+      "PlatformStatePointer": 883254727
     },
     "Seat": {
       "Occupant": 512
@@ -273,16 +273,16 @@
       "TurnSpeed": 544
     },
     "StatsItem": {
-      "Value": 47421
+      "Value": 152
     },
     "Tool": {
-      "Tooltip": 1104,
-      "TextureId": 840,
-      "Grip": 1172,
-      "Enabled": 1185,
-      "CanBeDropped": 1184,
-      "ManualActivationOnly": 1186,
-      "RequiresHandle": 1187
+      "Tooltip": 1112,
+      "TextureId": 848,
+      "Grip": 1180,
+      "Enabled": 1193,
+      "CanBeDropped": 1192,
+      "ManualActivationOnly": 1194,
+      "RequiresHandle": 149
     },
     "Clothing": {
       "Template": 232,
@@ -295,8 +295,8 @@
       "BodyPart": 304
     },
     "Camera": {
-      "Position": 228,
-      "Rotation": 192,
+      "Position": 0,
+      "Rotation": 0,
       "CameraSubject": 176,
       "FieldOfView": 296,
       "ImagePlaneDepth": 724,
@@ -308,7 +308,7 @@
       "Primitive": 376,
       "Transparency": 280,
       "Color3": 284,
-      "Shape": 416,
+      "Shape": 448,
       "Massless": 290,
       "CastShadow": 288,
       "Locked": 289,
@@ -332,13 +332,13 @@
       "CanQuery": 32
     },
     "MeshPart": {
-      "MeshId": 760,
-      "Texture": 808,
-      "MeshSize": 528
+      "MeshId": 784,
+      "Texture": 832,
+      "MeshSize": 520
     },
     "Model": {
-      "PrimaryPart": 576,
-      "Scale": 300
+      "PrimaryPart": 584,
+      "Scale": 308
     },
     "SpecialMesh": {
       "Scale": 172,
@@ -356,17 +356,17 @@
       "Part1": 176
     },
     "UnionOperation": {
-      "AssetId": 760
+      "AssetId": 784
     },
     "PlayerMouse": {
       "Workspace": 312,
       "Icon": 176
     },
     "GuiObject": {
-      "ScreenGui_Enabled": 1037,
+      "ScreenGui_Enabled": 0,
       "Position": 680,
       "Size": 712,
-      "Visible": 1840,
+      "Visible": 1837,
       "Image": 1648,
       "Text": 2608,
       "RichText": 1992,
@@ -505,7 +505,7 @@
       "Speed": 188,
       "TimePosition": 192,
       "Looped": 205,
-      "IsPlaying": 2624
+      "IsPlaying": 2632
     },
     "Animator": {
       "ActiveAnimations": 2336
@@ -551,7 +551,7 @@
     }
   },
   "Astro Verification": {
-    "Version": "version-2c6fd5e09aaf4cfa",
+    "Version": "version-a6be0dc9d0dd480e",
     "Verified": false
   }
 }
